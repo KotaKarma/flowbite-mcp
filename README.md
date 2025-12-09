@@ -16,6 +16,8 @@
 
 An [MCP server](https://flowbite.com/docs/getting-started/mcp/) that enables AI assistants to access the [Flowbite](https://flowbite.com/) library of Tailwind CSS components—including UI elements, forms, typography, and plugins—while offering an intelligent theme generator for creating custom branded designs within AI-driven development environments.
 
+https://flowbite.com/docs/getting-started/mcp/ 
+
 ## MCP Features
 
 ### Tools:
